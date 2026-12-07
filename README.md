@@ -15,6 +15,8 @@ Both support the chapter "Parasocial shielding: A computational analysis of audi
 
 **Tools**
 
+- [stock-sentinel](https://github.com/RyanGautreaux/stock-sentinel): news sentiment scoring for publicly traded companies, with paper trading ([live app](https://sentinelstarlit.netlify.app/))
+- [zoharn-speaks](https://github.com/RyanGautreaux/zoharn-speaks): Masonic and mystical texts oracle drawing on public-domain sacred texts
 - [py-pocket-ry](https://github.com/RyanGautreaux/py-pocket-ry): ADHD focus coach desktop companion (Python, Tkinter)
 
 **Elsewhere**
