@@ -1,16 +1,22 @@
-## Hi there 👋
+### Ryan J. Gautreaux
 
-<!--
-**RyanGautreaux/RyanGautreaux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Communication instructor at the University of West Georgia and Ph.D. candidate in Communication at Georgia State University. I study misinformation correction, parasocial audiences, and media framing with computational text analysis. Editor-in-Chief of the [Journal of Global Perspectives in Communication and Media](https://jgpcm.org/).
 
-Here are some ideas to get you started:
+**Research code**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Detecting-PSI](https://github.com/RyanGautreaux/Detecting-PSI): lexicon-based detection of parasocial, fandom, and shielding cues in social media posts
+- [LDA-topic-modeling](https://github.com/RyanGautreaux/LDA-topic-modeling): topic model for audience discourse themes
+
+Both support the chapter "Parasocial shielding: A computational analysis of audience defense in celebrity controversy" (forthcoming, Lexington Books).
+
+**Data**
+
+- [virustweets1](https://github.com/RyanGautreaux/virustweets1): COVID-19 tweet dates and IDs
+
+**Tools**
+
+- [py-pocket-ry](https://github.com/RyanGautreaux/py-pocket-ry): ADHD focus coach desktop companion (Python, Tkinter)
+
+**Elsewhere**
+
+[about.me/rygo](https://about.me/rygo) · [ORCID](https://orcid.org/0000-0002-2804-4668) · [Google Scholar](https://scholar.google.com/citations?user=CSgLibcAAAAJ) · [LinkedIn](https://www.linkedin.com/in/ryangaut/)
